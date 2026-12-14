@@ -1,0 +1,8 @@
+web/node_modules/
+web/.next/
+.env*
+
+web/next-env.d.ts
+*.tsbuildinfo
+__pycache__/
+.DS_Store
